@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tickflow_bg">#FF08090B</color>
+    <color name="tickflow_accent">#FF8B5CF6</color>
+
+    <!-- Window theme only: paints the dark background before Compose draws its first frame,
+         so there is no white flash at cold start. All real styling lives in TickFlowTheme. -->
+    <style name="Theme.TickFlow" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/tickflow_bg</item>
+    </style>
+</resources>

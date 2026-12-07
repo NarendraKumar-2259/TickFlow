@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watchlist_overline">Markets</string>
+    <string name="watchlist_title">Watchlist</string>
+    <string name="watchlist_empty">No symbols yet</string>
+</resources>
